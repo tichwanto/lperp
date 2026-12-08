@@ -1,0 +1,6 @@
+.git
+node_modules
+*.md
+*.bpmn
+umrah_*
+erp-landing-page.html
